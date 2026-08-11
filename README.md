@@ -12,8 +12,8 @@
 - провела сценарный анализ: оптимизированное выполнение собственными силами оказалось на 434,533 млн руб. дешевле полного подрядного сценария;
 
 Подготовила аналитические таблицы, визуализации, выводы и материалы для защиты ВКР. Работа защищена на «5», результаты планируется использовать в компании при составлении годового плана работ.
-
-🔗 [https://github.com/nooncatt/Tinkoff-cashback-analysis](https://github.com/nooncatt/industrial-scheduling-optimization)
+**Стек:** Python, Pandas, NumPy, pulp, highs, SP-SAT...  
+🔗 [https://github.com/nooncatt/industrial-scheduling-optimization](https://github.com/nooncatt/industrial-scheduling-optimization)
 
 ### 2. Анализ программы кэшбэка Тинькофф
 - глубинный статистический анализ поведения клиентов;
@@ -37,7 +37,7 @@
 - осуществлен подбор гиперпараметров с использованием GridSearchCV, RandomizedSearchCV и Optuna;
 - проведено сравнение моделей по качеству работы и по времени получения ответа;
 - интерпретация полученные результаты и оценика их практической значимости.
-**Стек:** Pandas, NumPy, Matplotlib, Sclearn, geopandas, статистика... 
+**Стек:** Pandas, NumPy, Matplotlib, Sclearn, geopandas, статистика. 
 🔗 [https://github.com/nooncatt/classification-on-Earthquake-Dataset](https://github.com/nooncatt/classification-on-Earthquake-Dataset)
 
 
